@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f6f7fb;
+  color: #1a1a2e;
+}
+a { text-decoration: none; color: inherit; }
+.container { max-width: 960px; margin: 0 auto; padding: 24px; }
+.navbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 24px; background: #1a1a2e; color: white;
+}
+.navbar a { margin-left: 16px; color: #ddd; }
+.navbar a:hover { color: white; }
+.card {
+  background: white; border-radius: 12px; padding: 20px; margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+button {
+  background: #4f46e5; color: white; border: none; padding: 10px 16px;
+  border-radius: 8px; cursor: pointer; font-size: 14px;
+}
+button:hover { background: #4338ca; }
+button:disabled { background: #aaa; cursor: not-allowed; }
+input, select, textarea {
+  padding: 8px 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px;
+  width: 100%; margin-bottom: 10px;
+}
+.seat-grid { display: flex; flex-direction: column; gap: 6px; }
+.seat-row { display: flex; gap: 6px; align-items: center; }
+.seat {
+  width: 32px; height: 32px; border-radius: 6px; display: flex;
+  align-items: center; justify-content: center; font-size: 11px; cursor: pointer;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+.seat.AVAILABLE { background: #4ade80; color: #064e21; }
+.seat.HELD { background: #fbbf24; color: #78350f; cursor: not-allowed; }
+.seat.BOOKED { background: #f87171; color: #7f1d1d; cursor: not-allowed; }
+.seat.SELECTED { background: #4f46e5; color: white; }
+.error { color: #dc2626; font-size: 13px; }
+.success { color: #16a34a; font-size: 13px; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 12px; }
